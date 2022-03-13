@@ -5,5 +5,7 @@ docker-compose up -d
 docker-compose stop
 
 ### コンテナログイン
-docker ps
-→対象のコンテナIDを確認
+docker ps  
+→対象のコンテナIDを確認  
+  
+docker exec -it <コンテナID> bash  
